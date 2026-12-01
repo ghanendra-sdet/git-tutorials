@@ -32,6 +32,8 @@ git clone <url>                            # copy a remote repo locally
 
 ```bash
 git status                                 # what's going on right now
+git diff                                   # unstaged changes, line by line
+git diff --staged                          # what the next commit will contain
 git add <file>                             # stage a specific file
 git add .                                  # stage everything (check status first!)
 git add -p                                 # stage interactively, chunk by chunk
@@ -110,6 +112,9 @@ git merge upstream/main                    # sync your fork with the original
 git rm --cached <file>                     # stop tracking, keep the file locally
 git rebase main                            # replay commits on a new base — own branch only
 git merge --abort                          # bail out of a conflicted merge
+git rebase --continue                      # after fixing a conflict and staging it
+git rebase --abort                         # bail out of a rebase, back to where you started
+git blame <file>                           # who last changed each line, and in which commit
 git remote prune origin                    # clean up stale remote-tracking branches
 git format-patch -1 HEAD                   # export last commit as a patch file
 git commit -S -m "message"                 # signed commit

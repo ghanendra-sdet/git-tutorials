@@ -47,6 +47,7 @@ git log --graph --oneline --all            # visual branch history
 git branch                                 # list branches
 git checkout -b feature/name               # create + switch, one command
 git switch feature/name                    # switch (modern alternative to checkout)
+git switch -c feature/name                 # create + switch (modern form of checkout -b)
 git merge feature/name                     # merge into current branch
 git branch -d feature/name                 # delete (safe, refuses if unmerged)
 git branch -D feature/name                 # force delete
@@ -76,6 +77,8 @@ git stash push -m "note"                   # stash with a label
 ## Undo & Recovery
 
 ```bash
+git restore <file>                         # discard unstaged edits to a file (cannot be undone)
+git restore --staged <file>                # unstage, keep the edits
 git revert <hash>                          # undo via a new commit — safe on shared branches
 git reset --soft HEAD~1                    # undo commit, keep staged
 git reset --mixed HEAD~1                   # undo commit, keep unstaged

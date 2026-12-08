@@ -96,6 +96,9 @@ git cherry-pick <hash>                     # apply one specific commit here
 git tag -a v1.0.0 -m "message"             # annotated tag (use this one)
 git push origin v1.0.0                     # tags don't push automatically
 git push origin --tags                     # push all tags
+git tag                                    # list tags
+git tag -d v1.0.0                          # delete a tag locally
+git push origin --delete v1.0.0            # delete it on the remote too
 ```
 
 ## Fork Workflow
@@ -104,6 +107,7 @@ git push origin --tags                     # push all tags
 git remote add upstream <original-repo-url>
 git fetch upstream
 git merge upstream/main                    # sync your fork with the original
+git push origin main                       # update your fork on GitHub as well
 ```
 
 ## Advanced

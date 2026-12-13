@@ -25,6 +25,7 @@ git init                                   # start tracking a folder
 git config --global user.name "Name"
 git config --global user.email "you@example.com"
 git config --global init.defaultBranch main
+git config --list --show-origin            # every setting, and the file it comes from
 git clone <url>                            # copy a remote repo locally
 ```
 
@@ -60,6 +61,8 @@ git branch -D feature/name                 # force delete
 ```bash
 git remote add origin <url>
 git remote -v                              # list remotes
+git remote set-url origin <new-url>        # point origin elsewhere (e.g. HTTPS to SSH)
+git branch -vv                             # each branch's upstream, and how far ahead/behind
 git push -u origin main                    # first push, sets upstream
 git push                                   # every push after that
 git fetch origin                           # check for updates, don't merge

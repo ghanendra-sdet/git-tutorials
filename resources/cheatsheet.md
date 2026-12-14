@@ -42,6 +42,8 @@ git commit -m "message"                    # save a snapshot
 git commit --amend --no-edit               # add a forgotten file to the last commit
 git log --oneline                          # condensed history
 git log --graph --oneline --all            # visual branch history
+git show <hash>                            # one commit: message + full diff
+git log -p <file>                          # every change ever made to one file
 ```
 
 ## Branching & Merging
@@ -88,6 +90,8 @@ git revert <hash>                          # undo via a new commit — safe on s
 git reset --soft HEAD~1                    # undo commit, keep staged
 git reset --mixed HEAD~1                   # undo commit, keep unstaged
 git reset --hard HEAD~1                    # undo commit, discard changes (dangerous)
+git clean -nd                              # preview exactly what clean -fd would delete
+git clean -fd                              # delete untracked files and folders (cannot be undone)
 git reflog                                 # find "lost" commits — the real safety net
 git branch recovery HEAD@{1}               # recover a lost commit safely
 git cherry-pick <hash>                     # apply one specific commit here

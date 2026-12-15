@@ -79,6 +79,9 @@ git stash                                  # shelve current changes
 git stash pop                              # bring back + remove from stash
 git stash list                             # see what's shelved
 git stash push -m "note"                   # stash with a label
+git stash -u                               # also shelve new, untracked files
+git stash apply stash@{1}                  # bring back an older stash, keep it in the list
+git stash drop stash@{0}                   # delete one stash
 ```
 
 ## Undo & Recovery

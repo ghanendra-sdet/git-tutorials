@@ -50,9 +50,12 @@ git log -p <file>                          # every change ever made to one file
 
 ```bash
 git branch                                 # list branches
+git branch -a                              # include remote branches too
 git checkout -b feature/name               # create + switch, one command
 git switch feature/name                    # switch (modern alternative to checkout)
 git switch -c feature/name                 # create + switch (modern form of checkout -b)
+git switch -                               # jump back to the previous branch
+git branch -m new-name                     # rename the current branch
 git merge feature/name                     # merge into current branch
 git branch -d feature/name                 # delete (safe, refuses if unmerged)
 git branch -D feature/name                 # force delete

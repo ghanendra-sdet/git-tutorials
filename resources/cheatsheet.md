@@ -72,6 +72,8 @@ git push -u origin main                    # first push, sets upstream
 git push                                   # every push after that
 git fetch origin                           # check for updates, don't merge
 git pull origin main                       # fetch + merge in one step
+git pull --rebase                          # fetch + replay your commits on top, no merge commit
+git push origin --delete feature/name      # delete a branch on GitHub
 git push --force-with-lease                # safer forced push
 ```
 

@@ -42,6 +42,9 @@ git commit -m "message"                    # save a snapshot
 git commit --amend --no-edit               # add a forgotten file to the last commit
 git log --oneline                          # condensed history
 git log --graph --oneline --all            # visual branch history
+git log --author="Name"                    # only commits by one person
+git log --since="2 weeks ago"              # only recent commits
+git log -S "text"                          # commits that added or removed this text
 git show <hash>                            # one commit: message + full diff
 git log -p <file>                          # every change ever made to one file
 ```

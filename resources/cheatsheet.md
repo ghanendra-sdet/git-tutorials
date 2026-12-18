@@ -97,10 +97,13 @@ git stash drop stash@{0}                   # delete one stash
 ```bash
 git restore <file>                         # discard unstaged edits to a file (cannot be undone)
 git restore --staged <file>                # unstage, keep the edits
+git restore --source=<hash> <file>         # bring back a file as it was in an older commit
+git commit --amend -m "new message"        # reword the last commit (only if not pushed)
 git revert <hash>                          # undo via a new commit — safe on shared branches
 git reset --soft HEAD~1                    # undo commit, keep staged
 git reset --mixed HEAD~1                   # undo commit, keep unstaged
 git reset --hard HEAD~1                    # undo commit, discard changes (dangerous)
+git reset --hard origin/main               # make local main match GitHub, drop local work
 git clean -nd                              # preview exactly what clean -fd would delete
 git clean -fd                              # delete untracked files and folders (cannot be undone)
 git reflog                                 # find "lost" commits — the real safety net

@@ -140,6 +140,10 @@ git merge --abort                          # bail out of a conflicted merge
 git rebase --continue                      # after fixing a conflict and staging it
 git rebase --abort                         # bail out of a rebase, back to where you started
 git blame <file>                           # who last changed each line, and in which commit
+git bisect start                           # hunt for the commit that broke something
+git bisect bad                             # mark the current commit as broken
+git bisect good <hash>                     # mark a known-good older commit; git checks out the middle
+git bisect reset                           # finish and return to where you started
 git remote prune origin                    # clean up stale remote-tracking branches
 git format-patch -1 HEAD                   # export last commit as a patch file
 git commit -S -m "message"                 # signed commit

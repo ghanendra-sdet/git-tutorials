@@ -135,6 +135,9 @@ git push origin main                       # update your fork on GitHub as well
 
 ```bash
 git rm --cached <file>                     # stop tracking, keep the file locally
+git check-ignore -v <file>                 # which .gitignore rule is ignoring this file
+git ls-files                               # every file git is tracking
+git shortlog -sn                           # commit count per author
 git rebase main                            # replay commits on a new base — own branch only
 git merge --abort                          # bail out of a conflicted merge
 git rebase --continue                      # after fixing a conflict and staging it

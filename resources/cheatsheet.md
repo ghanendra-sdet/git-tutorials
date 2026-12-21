@@ -150,6 +150,9 @@ git bisect reset                           # finish and return to where you star
 git remote prune origin                    # clean up stale remote-tracking branches
 git format-patch -1 HEAD                   # export last commit as a patch file
 git commit -S -m "message"                 # signed commit
+git worktree add -b hotfix ../hotfix       # new branch in its own folder, current work untouched
+git worktree list                          # every folder attached to this repo
+git worktree remove ../hotfix              # delete that folder, keep the branch
 ```
 
 ---

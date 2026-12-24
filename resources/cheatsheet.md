@@ -26,6 +26,9 @@ git config --global user.name "Name"
 git config --global user.email "you@example.com"
 git config --global init.defaultBranch main
 git config --list --show-origin            # every setting, and the file it comes from
+git config --global alias.st status        # shortcut: git st = git status
+git config --global pull.rebase true       # make every git pull rebase instead of merge
+git config --global push.autoSetupRemote true  # first push of a new branch needs no -u
 git clone <url>                            # copy a remote repo locally
 ```
 

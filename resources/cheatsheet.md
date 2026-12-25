@@ -77,6 +77,9 @@ git branch -vv                             # each branch's upstream, and how far
 git push -u origin main                    # first push, sets upstream
 git push                                   # every push after that
 git fetch origin                           # check for updates, don't merge
+git fetch --prune                          # fetch, and forget branches deleted on GitHub
+git log origin/main..HEAD                  # your commits not pushed yet
+git remote show origin                     # remote details: URL, branches, what tracks what
 git pull origin main                       # fetch + merge in one step
 git pull --rebase                          # fetch + replay your commits on top, no merge commit
 git push origin --delete feature/name      # delete a branch on GitHub
